@@ -1,10 +1,10 @@
-### Requirement Set Name: Navigation Requirements
+**Requirement Set Name:**  Navigation Requirements
 
-###  Description:
+**Description:**  
 
 Site navigation will follow a predictable and usable structure.
 
-###  Requirements
+**Requirements**  
 
 * Top navigation menu shall have a clear hierarchical structure with every category and subcategory included in a drop-down menu
 * Homepage shall be linked and accessible from every page
