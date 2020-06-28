@@ -1,4 +1,3 @@
-# Requirements
 This site will follow the four main guidelines of electronic accessibility standards detailed by the [W3C WAI(web accessibility initiative)](https://www.w3.org/WAI/fundamentals/accessibility-principles/). The standard will be met by using logical and semantic HTML markup, as well as the appropriate HTML and ARIA attributes needed to create a versatile user experience.
 These guidelines include:
 ###  Perceivable
