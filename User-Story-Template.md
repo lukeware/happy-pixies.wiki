@@ -2,7 +2,7 @@
 
 **Story:** As a <USER TYPE>, I want to <ACTION>, so that <REASON>.
 
-**Estimated Size:** Wait for week 3 to do this, skip for week 2.
+**Estimated Size:** To be done for week 3 assignment "Estimating Size", skip for week 2. 
 
 **Acceptance Criteria:**
 
