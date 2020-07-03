@@ -1,4 +1,4 @@
-**Story:** As a user, I want to browse a list of links to popular poets, so that I can read the poems of my favorite poets.
+**Story:** As a user, I want to browse a list of links to popular poets, so that I can learn about my historically important poets and read their work.
 
 **Estimated Size:** TBD
 
