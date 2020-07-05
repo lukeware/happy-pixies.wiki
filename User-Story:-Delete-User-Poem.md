@@ -4,6 +4,5 @@
 
 **Acceptance Criteria:**
 
-This story is from the perspective of a “Site Administrator”. It stipulates that a site administrator should be able to delete user submitted poems that violate the rules of the community. Acceptance criteria can include:
 * Poem is deleted from the site 
 * No record of the poem exists on the site
