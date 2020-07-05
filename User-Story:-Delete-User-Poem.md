@@ -1,4 +1,4 @@
-**Story:** As a site administrator, I want to be able to delete user poem submissions that violate community rules so that a record of the poems do not exist.
+**Story:** As a site administrator, I want to be able to delete a user poem submission that violates community rules so that a record of the poem does not exist.
 
 **Estimated Size:** TBD
 
