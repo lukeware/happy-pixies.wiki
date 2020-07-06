@@ -1,6 +1,6 @@
 Story: As a user I want the font size and color to be easy to the eyes, so that I can read without any problems.
 
-Estimated Size: TB
+Estimated Size: TBD
 
 Acceptance Criteria:
 
