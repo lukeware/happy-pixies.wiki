@@ -1,6 +1,6 @@
 **Story:** As a user, I want to be able to sort poems in ascending or descending date order so that I can quickly identify any poems I haven’t read yet.
 
-**Estimated Size:** To be done for week 3 assignment "Estimating Size", skip for week 2.
+**Estimated Size:** (md/AAR)
 
 **Acceptance Criteria:**
 
