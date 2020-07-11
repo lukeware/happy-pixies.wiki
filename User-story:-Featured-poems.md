@@ -1,6 +1,6 @@
 Story: As a user, I want to see featured poems on the landing page so that I can be exposed to poems I might not know about.
 
-Estimated Size: (md/AAR) (md/CC)
+Estimated Size: (md/AAR) (md/CC) (md/EL)
 
 Acceptance Criteria:
 * The landing page will feature 3 new or old poems daily.
