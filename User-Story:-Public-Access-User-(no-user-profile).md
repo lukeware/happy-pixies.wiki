@@ -2,7 +2,7 @@
 
 ## Story: As a User, I want access to website content, so that I can enjoy poetry and images.
 
-## Estimated Size: unknown
+## Estimated Size: (lg/CC)
 
 ## Acceptance Criteria:
 
