@@ -1,6 +1,6 @@
 Story: As a user, I want to be able to submit my own poems so that I can get my work out into the world.
 
-Estimated Size: TBD
+Estimated Size: (lg/EL)
 
 Acceptance Criteria:
 * A user can create a personal account that allows them to upload their own poetry.
