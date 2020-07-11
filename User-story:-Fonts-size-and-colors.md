@@ -1,6 +1,6 @@
 Story: As a user I want the font size and color to be easy to the eyes, so that I can read without any problems.
 
-Estimated Size: (sm/AAR) (sm/CC)
+Estimated Size: (sm/AAR) (sm/CC) (sm/EL)
 
 Acceptance Criteria:
 
