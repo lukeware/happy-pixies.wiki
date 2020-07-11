@@ -1,6 +1,6 @@
 Story: As a user, I want the site I visit to be safe and secured so that my information or device will not be compromised.
 
-Estimated Size: (XL/AAR)
+Estimated Size: (lg/AAR)
 
 Acceptance Criteria:
 
