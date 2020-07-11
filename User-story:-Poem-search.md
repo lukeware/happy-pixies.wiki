@@ -1,6 +1,6 @@
 Story: As a user, I want to be able to search for poems by topic so that I can find poems that interest me.
 
-Estimated Size: (md/AAR)
+Estimated Size: (md/AAR) (md/EL)
 
 Acceptance Criteria:
 * User can enter words into a search bar.
