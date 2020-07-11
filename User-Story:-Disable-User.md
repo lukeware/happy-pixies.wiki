@@ -1,6 +1,6 @@
 **Story:** As a site administrator, I want to be able to disable a user who violates the community rules so that the user may no longer submit poems to the site.
 
-**Estimated Size:** (sm/AAR)
+**Estimated Size:** (sm/AAR) (md/EL)
 
 **Acceptance Criteria:**
 
