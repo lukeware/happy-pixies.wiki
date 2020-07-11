@@ -1,6 +1,6 @@
 **Story:** As a User, I want to be able to add ratings and comments, so that I can search for popular poems.
 
-**Estimated Size:** (md/AAR) (md/CC)
+**Estimated Size:** (md/AAR) (md/CC) (lg/EL)
 
 **Acceptance Criteria:**
 
