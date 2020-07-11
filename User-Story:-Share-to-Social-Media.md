@@ -1,6 +1,6 @@
 **Story:** As a User, I want to be able to share poetry via my social, so that I can invite peers to my poetry resource.
 
-**Estimated Size:** To be done for week 3 assignment "Estimating Size", skip for week 2.
+**Estimated Size:** (lg/CC)
 
 **Acceptance Criteria:**
 
