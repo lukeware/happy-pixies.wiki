@@ -1,6 +1,6 @@
 **Story:** As a User, I want to be able to add ratings and comments, so that I can search for popular poems.
 
-**Estimated Size:** To be done for week 3 assignment "Estimating Size", skip for week 2.
+**Estimated Size:** (M/AAR)
 
 **Acceptance Criteria:**
 
