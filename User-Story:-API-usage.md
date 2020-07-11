@@ -1,6 +1,6 @@
 **Story:** As a developer, I want to call a poetry API, so that the users of the app/site have a large database of poets and poems to explore<REASON>.
 
-**Estimated Size:** TBD
+**Estimated Size:** (M/AAR)
 
 **Acceptance Criteria:**
 
