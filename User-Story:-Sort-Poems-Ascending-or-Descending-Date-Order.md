@@ -1,6 +1,6 @@
 **Story:** As a user, I want to be able to sort poems in ascending or descending date order so that I can quickly identify any poems I haven’t read yet.
 
-**Estimated Size:** (md/AAR) (md/EL)
+**Estimated Size:** (md/AAR) (md/EL) (lg/DD)
 
 **Acceptance Criteria:**
 
