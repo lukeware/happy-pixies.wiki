@@ -1,6 +1,6 @@
 **Story:** As a user, I want to browse a list of links to popular poets, so that I can learn about historically important poets and read their work.
 
-**Estimated Size:** (sm/AAR), (m/CC), (m/EL)
+**Estimated Size:** (sm/AAR), (m/CC), (m/EL), (m/DD)
 
 **Acceptance Criteria:**
 
