@@ -1,6 +1,6 @@
 **Story:** As a User, I want to be able to share poetry via my social, so that I can invite peers to my poetry resource.
 
-**Estimated Size:** (lg/CC) (md/EL)
+**Estimated Size:** (lg/CC) (md/EL) (sm/DD)
 
 **Acceptance Criteria:**
 
