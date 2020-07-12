@@ -1,6 +1,6 @@
 Story: As a user, I would like to be able to create a personal account so that I can favorite poems that I like.
 
-Estimated Size: (lg/AAR) (lg/CC) (lg/EL)
+Estimated Size: (lg/AAR) (lg/CC) (lg/EL) (xl/DD)
 
 Acceptance Criteria:
 * The user can create a username and password.
